@@ -160,7 +160,9 @@
 
   function viewProduct(id) {
     const product = products.find(p => p.id === id);
-
+    console.log("Product price:", product.price);
+    console.log("Price type:", typeof product.price);
+    
     trackEvent("view_item", {
       currency: "USD",
       value: product.price,
