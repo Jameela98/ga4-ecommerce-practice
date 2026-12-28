@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TechStore | E-commerce Practice</title>
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GXS7Q16K5S"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-GXS7Q16K5S', {
-  debug_mode: true
-});
-</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GXS7Q16K5S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GXS7Q16K5S', {
+      debug_mode: true
+    });
+  </script>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -129,16 +128,21 @@
 
   let cart = [];
 
-  // GA4 event helper: events are queued for Google Tag when it is installed.
+  // GA4 event helper: sends debug_mode during troubleshooting.
   window.dataLayer = window.dataLayer || [];
 
-  function trackEvent(eventName, parameters) {
-  if (typeof window.gtag === "function") {
-    window.gtag("event", eventName, parameters);
-  }
+  function trackEvent(eventName, parameters = {}) {
+    const payload = {
+      ...parameters,
+      debug_mode: true
+    };
 
-  console.log("GA4 event:", eventName, parameters);
-}
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, payload);
+    }
+
+    console.log("GA4 event:", eventName, payload);
+  }
 
   function displayProducts() {
     const container = document.getElementById("products");
