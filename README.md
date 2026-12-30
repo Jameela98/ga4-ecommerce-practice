@@ -134,6 +134,9 @@ A four-step **Closed Funnel** (`Active Users`, exact event matching) was built t
 
 **Key analytical consideration:** A larger sample size is required before making UX or conversion optimization decisions based on device-level differences.
 
+![Purchase Funnel Exploration](Purchase%20Funnel%20Exploration%20.png)
+
+![Purchase Funnel Exploration - Device Breakdown](Purchase%20Funnal%20Exploration%201.png)
 
 
 ### 2. Product Performance Analysis
@@ -147,6 +150,7 @@ A **Free Form Exploration** using `Item name` (after noticing custom `Product_na
 - Product popularity by quantity and revenue contribution are different performance indicators and should not be treated as interchangeable.
 
 This analysis demonstrates the importance of evaluating product performance using multiple metrics rather than relying on sales volume alone.
+![Product Performance Analysis](Product%20Performance%20Analysis.png)
 
 
 
@@ -163,6 +167,9 @@ Key Findings:
 
 These observations describe the collected test data and should not be interpreted as evidence of real marketing channel performance.
 
+![Traffic Acquisition Analysis](Traffic%20Acquisition%20Analysis.png)
+
+![Traffic Acquisition Analysis - Source / Medium](Traffic%20Acquisition%20Analysis%201.png)
 
 ### 4. Data Quality Investigation: `(not set)` Revenue
 
@@ -185,6 +192,7 @@ The investigation highlighted the importance of understanding data collection co
 ### 5. Landing Page Analysis
 
 The Landing Page report was reviewed, but deeper page-level analysis was skipped because TechStore currently consists of a single page.
+![Landing Page Analysis](Landing%20page%20Analysis.png)
 
 
 ---
